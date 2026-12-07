@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-book-theme="iron-brass">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Industrial Revolution — Monograph Edition · 100-Page Digital Folio</title>
+  <meta name="description" content="Energy, Mechanization, Capital, and the Remaking of the Modern World (1500–1914)">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='%231E242B'/><text x='32' y='44' font-size='38' text-anchor='middle' fill='%23B85023'>⚙</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="data/book-bundle.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-stage">Skip to book content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <div class="brand-cluster">
+        <button type="button" class="brand-link" data-nav="cover" aria-label="Return to Cover">
+          <span class="brand-mark" aria-hidden="true">⚙</span>
+          <span class="brand-text">
+            <span class="brand-eyebrow">Monograph Edition · 100-Page Digital Folio</span>
+            <span class="brand-title">The Industrial Revolution</span>
+          </span>
+        </button>
+      </div>
+
+      <nav class="primary-nav" aria-label="Primary Views">
+        <button type="button" class="nav-btn active" data-nav="cover">Cover &amp; TOC</button>
+        <button type="button" class="nav-btn" data-nav="book">100-Page Folio</button>
+        <button type="button" class="nav-btn" data-nav="chapter">Chapters</button>
+        <button type="button" class="nav-btn" data-nav="atlas">Data Atlas</button>
+        <button type="button" class="nav-btn" data-nav="timeline">Timeline</button>
+        <button type="button" class="nav-btn" data-nav="bibliography">Bibliography</button>
+        <button type="button" class="nav-btn" data-nav="index">Index</button>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-trigger-wrap">
+          <input type="search" id="global-search-input" class="search-input" placeholder="Search 100 pages…" aria-label="Search full book text">
+        </div>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle Light/Dark archival theme" title="Toggle Light/Dark Mode">
+          <span class="theme-icon">◐</span>
+        </button>
+        <button type="button" id="print-book-btn" class="icon-btn" aria-label="Print 100-page book" title="Print / Save PDF">
+          ⎙
+        </button>
+        <a class="companion-pill" href="https://amirahmedimtiaz.github.io/renaissance-book/" target="_blank" rel="noopener noreferrer" title="Companion Volume: The Renaissance">
+          The Renaissance ↗
+        </a>
+      </div>
+    </div>
+    <div class="reading-progress-track" aria-hidden="true">
+      <div class="reading-progress-fill" id="reading-progress-fill"></div>
+    </div>
+  </header>
+
+  <main id="main-stage" class="main-stage" tabindex="-1">
+    <section id="view-cover" class="view-panel active">
+      <div class="cover-hero">
+        <div class="cover-ornament" aria-hidden="true">PLATE I–XII · MINERAL &amp; MECHANIC FOLIO</div>
+        <h1 class="cover-title">The Industrial Revolution</h1>
+        <p class="cover-subtitle">Energy, Mechanization, Capital, and the Remaking of the Modern World (1500–1914)</p>
+        <div class="cover-cta-row">
+          <button type="button" class="btn-primary" id="start-reading-btn">Open Page 1 of 100</button>
+          <button type="button" class="btn-secondary" data-nav="atlas">Explore Data Atlas</button>
+          <button type="button" class="btn-secondary" data-nav="timeline">Master Timeline</button>
+        </div>
+        <div class="cover-stats-grid" id="cover-stats-grid">
+          <div class="stat-card"><span class="stat-val">43,971</span><span class="stat-lbl">Words</span></div>
+          <div class="stat-card"><span class="stat-val">100</span><span class="stat-lbl">Numbered Pages</span></div>
+          <div class="stat-card"><span class="stat-val">12</span><span class="stat-lbl">Chapters</span></div>
+          <div class="stat-card"><span class="stat-val">293</span><span class="stat-lbl">Verified Sources</span></div>
+          <div class="stat-card"><span class="stat-val">36</span><span class="stat-lbl">Data Tables</span></div>
+          <div class="stat-card"><span class="stat-val">5</span><span class="stat-lbl">Interactive Charts</span></div>
+        </div>
+      </div>
+
+      <div class="cover-toc-container" id="cover-toc-container">
+        <h2 class="section-banner">Table of Contents · Parts I–IV</h2>
+        <div class="parts-grid" id="parts-grid"></div>
+      </div>
+
+      <noscript>
+        <div class="noscript-toc">
+          <h2>Chapters</h2>
+          <ul>
+      <li>
+        <a href="#page/1">
+          <span class="toc-num">Ch. 1</span>
+          <span class="toc-title">The Pre-Industrial Crucible and Why Britain</span>
+          <span class="toc-pages">pp. 1–9</span>
+        </a>
+      </li>
+      <li>
+        <a href="#page/10">
+          <span class="toc-num">Ch. 2</span>
+          <span class="toc-title">King Cotton and Textile Mechanization</span>
+          <span class="toc-pages">pp. 10–18</span>
+        </a>
+      </li>
+      <li>
+        <a href="#page/19">
+          <span class="toc-num">Ch. 3</span>
+          <span class="toc-title">Coal, Iron, Metallurgy, and Heavy Engineering</span>
+          <span class="toc-pages">pp. 19–26</span>
+        </a>
+      </li>
+      <li>
+        <a href="#page/27">
+          <span class="toc-num">Ch. 4</span>
+          <span class="toc-title">Steam Power, Thermodynamics, and Energy Scaling</span>
+          <span class="toc-pages">pp. 27–35</span>
+        </a>
+      </li>
+      <li>
+        <a href="#page/36">
+          <span class="toc-num">Ch. 5</span>
+          <span class="toc-title">Transport, Logistics, and the Annihilation of Space</span>
+          <span class="toc-pages">pp. 36–43</span>
+        </a>
+      </li>
+      <li>
+        <a href="#page/44">
+          <span class="toc-num">Ch. 6</span>
+          <span class="toc-title">The Second Industrial Revolution: Electricity, Chemicals, and Precision Mass Production</span>
+          <span class="toc-pages">pp. 44–51</span>
+        </a>
+      </li>
+      <li>
+        <a href="#page/52">
+          <span class="toc-num">Ch. 7</span>
+          <span class="toc-title">Capital, Finance, Law &amp; the Rise of the Modern Corporation</span>
+          <span class="toc-pages">pp. 52–60</span>
+        </a>
+      </li>
+      <li>
+        <a href="#page/61">
+          <span class="toc-num">Ch. 8</span>
+          <span class="toc-title">Urbanization, Demography, Public Health &amp; Living Standards</span>
+          <span class="toc-pages">pp. 61–68</span>
+        </a>
+      </li>
+      <li>
+        <a href="#page/69">
+          <span class="toc-num">Ch. 9</span>
+          <span class="toc-title">Labor, Gender, Childhood &amp; Class Conflict</span>
+          <span class="toc-pages">pp. 69–76</span>
+        </a>
+      </li>
+      <li>
+        <a href="#page/77">
+          <span class="toc-num">Ch. 10</span>
+          <span class="toc-title">Global Diffusion: Europe, North America, Russia, and Meiji Japan</span>
+          <span class="toc-pages">pp. 77–84</span>
+        </a>
+      </li>
+      <li>
+        <a href="#page/85">
+          <span class="toc-num">Ch. 11</span>
+          <span class="toc-title">Empire, Enslavement, Raw Materials, and the Global South</span>
+          <span class="toc-pages">pp. 85–92</span>
+        </a>
+      </li>
+      <li>
+        <a href="#page/93">
+          <span class="toc-num">Ch. 12</span>
+          <span class="toc-title">Ideology, Culture, Ecology, and the Anthropocene Legacy</span>
+          <span class="toc-pages">pp. 93–100</span>
+        </a>
+      </li></ul>
+        </div>
+      </noscript>
+    </section>
+
+    <section id="view-book" class="view-panel" hidden></section>
+    <section id="view-chapter" class="view-panel" hidden></section>
+    <section id="view-atlas" class="view-panel" hidden></section>
+    <section id="view-timeline" class="view-panel" hidden></section>
+    <section id="view-bibliography" class="view-panel" hidden></section>
+    <section id="view-index" class="view-panel" hidden></section>
+    <section id="view-search" class="view-panel" hidden></section>
+  </main>
+
+  <div id="cite-popover" class="cite-popover" role="dialog" aria-label="Source Citation" hidden>
+    <div class="cite-popover-head">
+      <span id="cite-popover-label">Source</span>
+      <button type="button" id="cite-popover-close" aria-label="Close citation">×</button>
+    </div>
+    <div id="cite-popover-body" class="cite-popover-body"></div>
+  </div>
+
+  <div id="print-book-mount" class="print-only" aria-hidden="true"></div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>The Industrial Revolution</strong> · Monograph Edition · 100-Page Digital Folio
+      </div>
+      <div class="footer-links">
+        <a href="https://amirahmedimtiaz.github.io/renaissance-book/" target="_blank" rel="noopener noreferrer">Companion Volume: The Renaissance ↗</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
